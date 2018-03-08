@@ -1,1 +1,1 @@
-Welcome to the paperless wiki!
+![](overall.png)Welcome to the paperless wiki!
