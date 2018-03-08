@@ -1,3 +1,3 @@
-Welcome to the paperless wiki!
+Overall picture of the Paperless Architecture
 
 ![](overall.png)
